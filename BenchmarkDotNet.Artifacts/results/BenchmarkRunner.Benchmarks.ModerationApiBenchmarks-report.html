@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>BenchmarkRunner.Benchmarks.ModerationApiBenchmarks-20260505-142244</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.4, Windows 11 (10.0.26200.8246)
+Intel Core Ultra 7 265KF 3.90GHz, 1 CPU, 20 logical and 20 physical cores
+.NET SDK 10.0.201
+  [Host]     : .NET 10.0.5 (10.0.5, 10.0.526.15411), X64 RyuJIT x86-64-v3
+  Job-VOCCLO : .NET 10.0.5 (10.0.5, 10.0.526.15411), X64 RyuJIT x86-64-v3
+</code></pre>
+<pre><code>IterationCount=1  LaunchCount=1  WarmupCount=0  
+</code></pre>
+
+<table>
+<thead><tr><th>Method             </th><th>Model     </th><th>Mean   </th><th>Error</th><th>Rank</th><th>Allocated</th>
+</tr>
+</thead><tbody><tr><td>AnalyzeOneRequestForModel</td><td>deepseek-r1:1.5b</td><td>NA</td><td>NA</td><td>?</td><td>NA</td>
+</tr><tr><td>AnalyzeOneRequestForModel</td><td>deepseek-r1:8b</td><td>NA</td><td>NA</td><td>?</td><td>NA</td>
+</tr><tr><td>AnalyzeOneRequestForModel</td><td>qwen2.5:14b</td><td>NA</td><td>NA</td><td>?</td><td>NA</td>
+</tr><tr><td>AnalyzeOneRequestForModel</td><td>qwen2.5:7b</td><td>NA</td><td>NA</td><td>?</td><td>NA</td>
+</tr><tr><td>AnalyzeOneRequestForModel</td><td>mistral:7b</td><td>1.083 ms</td><td>NA</td><td>1</td><td>11.55 KB</td>
+</tr><tr><td>AnalyzeOneRequestForModel</td><td>llama3.1:8b</td><td>1.093 ms</td><td>NA</td><td>2</td><td>11.59 KB</td>
+</tr><tr><td>AnalyzeOneRequestForModel</td><td>gemma2:9b</td><td>1.287 ms</td><td>NA</td><td>3</td><td>11.67 KB</td>
+</tr><tr><td>AnalyzeOneRequestForModel</td><td>deepseek-r1:14b</td><td>228.409 ms</td><td>NA</td><td>4</td><td>29.57 KB</td>
+</tr><tr><td>AnalyzeOneRequestForModel</td><td>qwen2.5:1.5b</td><td>57,230.988 ms</td><td>NA</td><td>5</td><td>48.21 KB</td>
+</tr></tbody></table>
+</body>
+</html>

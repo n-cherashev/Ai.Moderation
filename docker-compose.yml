@@ -1,0 +1,51 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ai-moderation-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    healthcheck:
+      test: [ "CMD-SHELL", "ollama list >/dev/null 2>&1 || exit 1" ]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+
+  ollama-pull:
+    image: ollama/ollama:latest
+    container_name: ai-moderation-ollama-pull
+    depends_on:
+      ollama:
+        condition: service_healthy
+    entrypoint: [ "sh", "-c", "for m in ${OLLAMA_MODELS:-deepseek-r1:1.5b qwen2.5:1.5b deepseek-r1:8b qwen2.5:7b deepseek-r1:14b qwen2.5:14b llama3.1:8b mistral:7b}; do ollama pull $$m; done" ]
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    restart: "no"
+
+  moderation-api:
+    build:
+      context: .
+      dockerfile: Messeges.Moderation/Dockerfile
+    container_name: ai-moderation-api
+    depends_on:
+      ollama:
+        condition: service_healthy
+      ollama-pull:
+        condition: service_completed_successfully
+    ports:
+      - "8080:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      Llm__Provider: Ollama
+      Llm__BaseUrl: http://ollama:11434
+      Llm__Model: ${OLLAMA_MODEL:-deepseek-r1:1.5b}
+      Llm__TimeoutSeconds: 30
+      Moderation__MaxBatchSize: 50
+      Moderation__ToxicityThreshold: 70
+      Moderation__RudenessThreshold: 65
+      Worker__Enabled: "false"
+      OLLAMA_MODELS: ${OLLAMA_MODELS:-deepseek-r1:1.5b qwen2.5:1.5b deepseek-r1:8b qwen2.5:7b deepseek-r1:14b qwen2.5:14b llama3.1:8b mistral:7b}
+
+volumes:
+  ollama_data:

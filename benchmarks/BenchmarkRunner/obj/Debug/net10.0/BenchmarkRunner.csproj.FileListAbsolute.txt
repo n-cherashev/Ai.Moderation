@@ -1,0 +1,14 @@
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\obj\Debug\net10.0\BenchmarkRunner.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\obj\Debug\net10.0\BenchmarkRunner.AssemblyInfoInputs.cache
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\obj\Debug\net10.0\BenchmarkRunner.AssemblyInfo.cs
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\obj\Debug\net10.0\BenchmarkRunner.csproj.CoreCompileInputs.cache
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\bin\Debug\net10.0\BenchmarkRunner.exe
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\bin\Debug\net10.0\BenchmarkRunner.deps.json
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\bin\Debug\net10.0\BenchmarkRunner.runtimeconfig.json
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\bin\Debug\net10.0\BenchmarkRunner.dll
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\bin\Debug\net10.0\BenchmarkRunner.pdb
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\obj\Debug\net10.0\BenchmarkRunner.dll
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\obj\Debug\net10.0\refint\BenchmarkRunner.dll
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\obj\Debug\net10.0\BenchmarkRunner.pdb
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\obj\Debug\net10.0\BenchmarkRunner.genruntimeconfig.cache
+E:\Projects\Ai.Moderation\benchmarks\BenchmarkRunner\obj\Debug\net10.0\ref\BenchmarkRunner.dll

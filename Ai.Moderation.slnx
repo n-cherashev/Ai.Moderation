@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="benchmarks/BenchmarkRunner/BenchmarkRunner.csproj" />
+  <Project Path="Messeges.Moderation/Messeges.Moderation.csproj" />
+</Solution>
